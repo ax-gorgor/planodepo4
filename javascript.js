@@ -375,7 +375,7 @@ else {
 
 if (    getin!="1320" & getin!="1438" & getin!="2544"
         
-      & getin!="1324"  & getin!="4019"  
+      & getin!="1324"  & getin!="4019"  &  getin!="2511"
        & getin!="1431" & getin!="2532" & getin!="1087"
         & getin!="1434"  & getin!="2230"  & getin!="1602"
        & getin!="1433"   &   getin!="2525" &   getin!="2812"
@@ -680,7 +680,7 @@ else {
 if (  getin!="2017" & getin!="850" & getin!="1429" & getin!="1321" & getin!="4309"
        & getin!="1788" & getin!="1101" & getin!="1074" & getin!="1675"
           & getin!="4050" & getin!="4050"&  getin!="2515"
-          & getin!="2537" & getin!="2511" & getin!="1114"
+          & getin!="2537" &  getin!="1114"
       )
 
       
